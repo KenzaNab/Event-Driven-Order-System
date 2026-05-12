@@ -43,5 +43,3 @@ curl -X POST http://localhost:8080/api/orders \
 ```
 Watch the logs — you will see all events firing!
 
-## License
-MIT — Kenza Nabaghi
